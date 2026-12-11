@@ -4,6 +4,10 @@
 
 xangiが動くPCの画面をブラウザから閲覧・操作する拡張です。noVNCを利用し、同じPCのVNCサーバーへ接続します。
 
+<p>
+  <img src="docs/images/xangi-remote-desktop-cover.png" width="640" alt="ブラウザからPCの画面を操作するイラスト">
+</p>
+
 ## 主な機能
 
 - xangiの拡張画面から、同じポートでデスクトップへ接続

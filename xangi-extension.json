@@ -2,8 +2,9 @@
   "schemaVersion": 2,
   "id": "xangi-remote-desktop",
   "displayName": "xangi-remote-desktop",
+  "icon": "assets/icon.svg",
   "description": "ブラウザから同じPCの画面を閲覧し、マウスとキーボードで操作します。",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "entrypoint": "scripts/xangi-extension",
   "runtime": {
     "kind": "managed-http"

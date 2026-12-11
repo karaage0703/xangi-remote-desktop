@@ -4,6 +4,10 @@
 
 An xangi extension for viewing and controlling the desktop of the PC running xangi from a browser. It uses noVNC and connects to a VNC server on the same PC.
 
+<p>
+  <img src="docs/images/xangi-remote-desktop-cover.png" width="640" alt="Illustration of controlling a desktop computer from a browser">
+</p>
+
 ## Features
 
 - Desktop access through the existing xangi HTTP/WebSocket port
