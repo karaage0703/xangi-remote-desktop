@@ -28,7 +28,7 @@ The dark palette, green accent, 44px controls and home icon follow xangi. Connec
 ## Dependencies and distribution
 
 - noVNC 1.7.0: primarily MPL-2.0; complete original npm package source, AUTHORS and license texts are copied into `dist/vendor/novnc/` without modification. Bundled pako and other notices are preserved.
-- ws 8.22.0: MIT; its license is included by the build.
+- ws 8.23.2: MIT; its license is included by the build.
 - Original extension code: MIT, in separate files.
 - VNC servers: not bundled or copied. Their installation and distribution conditions require independent review.
 
